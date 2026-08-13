@@ -5,6 +5,7 @@ const { localDateParts } = require("../calendar/date-utils");
 const { resolveLunarBirthday, validateLunarBirthday } = require("../calendar/lunar");
 const { resolveSolarBirthday, validateSolarBirthday } = require("../calendar/solar");
 const { clone, validateData } = require("../storage/data");
+const { friendsToCsv, parseFriendsCsv } = require("../import-export/csv");
 const { CARE_STATE_FIELDS, ensureCycle } = require("./care-cycle");
 const { DueEngine } = require("./due-engine");
 const { DEFAULTS, POLICIES } = require("./policies");
@@ -86,6 +87,16 @@ class BirthdayCare {
 
   exportData() {
     return this.store.read();
+  }
+
+  exportCsv() {
+    return friendsToCsv(this.listFriends());
+  }
+
+  importCsv(text, { now = new Date() } = {}) {
+    const friends = parseFriendsCsv(text);
+    for (const friend of friends) this.upsertFriend(friend, { now });
+    return this.listFriends();
   }
 
   importData(data, { merge = false } = {}) {
