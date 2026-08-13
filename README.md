@@ -1,5 +1,9 @@
 # Birthday Care Agent
 
+[![CI](https://github.com/Sylvia1817/birthday-care-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Sylvia1817/birthday-care-agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933?logo=node.js&logoColor=white)](package.json)
+
 Your AI remembers the birthday. More importantly, it remembers what needs to happen before it.
 
 Birthday Care Agent is an **agent-native recurring relationship care engine**. It turns a birthday into an annual workflow without coupling your data or calendar logic to any chatbot, messaging app, or agent runtime.
@@ -12,8 +16,6 @@ Birthday Care Agent is an **agent-native recurring relationship care engine**. I
 - ✓ Idempotent pending/delivered actions
 - ✓ Portable local JSON and CSV
 - ✓ Agent-agnostic CommonJS API
-
-> No CI badge is shown until the public workflow has completed successfully.
 
 ## Quick Start
 
