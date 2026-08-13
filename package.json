@@ -1,0 +1,30 @@
+{
+  "name": "birthday-care-agent",
+  "version": "0.1.0",
+  "description": "Agent-native birthday and relationship care engine with solar/lunar calendars, recurring workflows, and portable local data.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "birthday-care": "bin/birthday-care.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.js",
+    "demo": "node examples/demo.js"
+  },
+  "dependencies": {
+    "lunar-javascript": "1.7.7"
+  }
+}
+
