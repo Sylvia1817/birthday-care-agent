@@ -1,0 +1,12 @@
+name: Feature request
+description: Suggest a portable core or adapter improvement
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: Explain the relationship-care workflow without private personal data.
+    validations:
+      required: true
+
